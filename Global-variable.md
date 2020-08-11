@@ -37,3 +37,21 @@ Way 2:
 // In Scripts
 NSString *NSForegroundColorAttributeName = @"NSColor";
 ```
+
+
+
+## Customize C Function
+
+In Scrtips:
+
+```objective-c
+CGRect CGRectMake(CGFloat x, CGFloat y, CGFloat width, CGFloat height)
+{
+  CGRect rect;
+  rect.origin.x = x; rect.origin.y = y;
+  rect.size.width = width; rect.size.height = height;
+  return rect;
+}
+```
+
+
