@@ -1,4 +1,3 @@
-# Fix Classes
 ## Features
 * Support using `_ivar, self.property (get set)` syntax in method.
 * Support adding properties and `weak` property
