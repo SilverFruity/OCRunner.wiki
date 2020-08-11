@@ -4,7 +4,9 @@
 * Support adding properties and `weak` property
 * Support adding or replace method(instance/class).
 * Support using `ORGMethodName` to call original method imp.
+* Support Category Syntax
 * Only Creating a new Class can confirm protocol.
+
 
 ### Fix existed Class
 
