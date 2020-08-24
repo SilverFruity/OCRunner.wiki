@@ -56,11 +56,15 @@ typedef enum: NSUInteger{
 }UIControlEvents;
 
 int main(){
-    UIControlEvents events = UIControlEventTouchDown;
+    UIControlEvents events = UIControlEventTouchDown | UIControlEventTouchDownRepeat;
+    if (events & UIControlEventTouchDown){
+        NSLog(@"UIControlEventTouchDown");
+    }
     NSLog(@"enum test: %lu",events);
     return events;
 }
 main();
+
 ```
 
 ## Struct
