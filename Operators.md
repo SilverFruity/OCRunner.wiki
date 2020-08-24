@@ -8,7 +8,7 @@
 6.  **~**
 7.  **sizeof**
 8.  **-**
-9. **[]**:  **only for get the value of array or dict**. ( int a = b[x]; )
+9. **[]**:  **only for get the value of NSArray or NSDictionary**. ( id a = b[x]; )
 
 ### Binary Operators:
 1. **+**
