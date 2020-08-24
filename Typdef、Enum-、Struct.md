@@ -85,7 +85,7 @@ struct CGSize {
     CGFloat height;
 };
 struct CGRect { 
-    CGPoint point;
+    CGPoint origin;
     CGSize size; 
 };
 int main(){
