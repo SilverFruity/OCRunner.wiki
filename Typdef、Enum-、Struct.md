@@ -1,4 +1,4 @@
-## typedef
+## Typedef
 
 Same to Objective-C
 
@@ -14,12 +14,18 @@ typedef long long IntegerType;
 typedef IntegerType dispatch_once_t;
 ```
 
-## enum
-Not surpport NS_ENUM and NS_OPTION.
+## Enum
+Not srpport NS_ENUM and NS_OPTION.
 
 You should use C syntax.
 
+#### Example:
+
+You can run the code by changing the content of **ViewController1** in OCRunnerDemo.
+
 ```objective-c
+// link NSLog
+void NSLog(NSString *format, ...);
 // the code is editing from UIKit.h and has deleted the pre-compiles. it can execute in OCRunner directly.
 // it will add a type named 'UIControlEvents' and it's super type is NSUInteger. same to typedef.
 // and all of them are global constant and the type of them is 'NSUInteger'
@@ -48,13 +54,26 @@ typedef enum: NSUInteger{
     UIControlEventSystemReserved                                    = 0xF0000000,  // range reserved for internal framework use
     UIControlEventAllEvents                                         = 0xFFFFFFFF
 }UIControlEvents;
+
+int main(){
+    UIControlEvents events = UIControlEventTouchDown;
+    NSLog(@"enum test: %lu",events);
+    return events;
+}
+main();
 ```
 
-## struct
+## Struct
 
 You can directly write the struct delaration in Script. 
 
+#### Example:
+
+You can run the code by changing the content of **ViewController1** in OCRunnerDemo.
+
 ```objective-c
+// link NSLog
+void NSLog(NSString *format, ...);
 // CGPoint must be in front of CGRect
 struct CGPoint { 
     CGFloat x;
@@ -65,10 +84,21 @@ struct CGSize {
     CGFloat width;
     CGFloat height;
 };
-struct CGSize { 
+struct CGRect { 
     CGPoint point;
     CGSize size; 
 };
+int main(){
+    CGRect rect;
+    rect.size.width = 1;
+    rect.size.height = 2;
+    rect.origin.x = 3;
+    rect.origin.y = 4;
+    NSLog(@"struct test: %@",[NSValue valueWithCGRect:rect]);
+    return 0;
+}
+main();
 ```
+
 
 
