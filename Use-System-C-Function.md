@@ -1,16 +1,14 @@
-it is really very simple in OCRunner.
+It is really very simple in OCRunner.
 
 ```objective-c
-//you only need add the C function declaration in Script.
-void
-dispatch_source_set_timer(dispatch_source_t source,
-    dispatch_time_t start,
-    uint64_t interval,
-    uint64_t leeway);
+//you only need to add the C function declaration in Script.
+//link NSLog
+void NSLog(NSString *format, ...);
 
 //then you can use it in Scrtips.
-dispatch_source_set_timer(timer, DISPATCH_TIME_NOW, 0.1 * NSEC_PER_SEC, 0 * NSEC_PER_SEC);
+NSLog(@"test for link function %@", @"xixi");
 ```
+You can run the code by changing the content of **ViewController1** in OCRunnerDemo.
 
 When you add this code in scripts. OCRunner will use `ORSearchedFunction` to search the pointer of function name. It's core is `SymbolSearch` (edit from fishhook).
 
