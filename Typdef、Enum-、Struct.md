@@ -6,14 +6,6 @@ Same to Objective-C
 typedef NSInteger dispatch_once_t;
 ```
 
-But have a problem
-
-```objective-c
-// problem code:
-typedef long long IntegerType;
-typedef IntegerType dispatch_once_t;
-```
-
 ## Enum
 Not srpport NS_ENUM and NS_OPTION.
 
